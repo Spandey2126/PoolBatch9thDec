@@ -1,0 +1,15 @@
+Test ID	Scenario	Expected Result	Actual Result	Status
+EX06-A	File Upload	File uploaded successfully	Uploaded successfully	Pass
+EX07-A	Frame Handling	Frame loaded successfully	Frame content displayed	Pass
+EX08-A	Alert Dialog	Alert handled	Alert accepted	Pass
+EX08-B	Confirm Dialog	Confirm handled	Result displayed as "Ok"	Pass
+EX08-C	Prompt Dialog	Prompt handled	Value captured	Pass
+EX09-A	Browser Information	Browser details displayed	Displayed successfully	Pass
+EX10-A	Drag And Drop	Item draggable	Item dropped successfully	Pass
+EX12-A	Drag Red Circle	Circle moved	Success	Pass
+EX12-B	Drag Green Circle	Circle moved	Success	Pass
+EX13-A	Form Validation	Validation triggered	Validation verified	Pass
+EX15-A	File Download	File downloaded	Download event verified	Pass
+EX16-A	Add Element	Delete button appears	Appeared successfully	Pass
+EX16-B	Remove Element	Delete button removed	Removed successfully	Pass
+EX20-A	Infinite Scroll	Dynamic content loads	Loaded successfully	Pass

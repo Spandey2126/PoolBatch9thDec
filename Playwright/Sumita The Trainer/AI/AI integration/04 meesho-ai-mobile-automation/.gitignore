@@ -1,0 +1,11 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+blob-report/
+dist/
+artifacts/screenshots/*.png
+artifacts/generated-test-cases/*.md
+artifacts/generated-test-cases/*.json
+!artifacts/generated-test-cases/.gitkeep
+!artifacts/screenshots/.gitkeep

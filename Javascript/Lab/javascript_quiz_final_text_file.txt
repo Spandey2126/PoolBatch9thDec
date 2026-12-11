@@ -1,0 +1,360 @@
+
+✅ JavaScript Quiz (50 Questions)
+Q.No
+Question
+Option A
+Option B
+Option C
+Option D
+Correct Answer
+1
+JavaScript is a ___ language.
+Compiled
+Interpreted
+Assembly
+Markup
+
+2
+Which tag is used to include JavaScript in HTML?
+<js>
+<javascript>
+<script>
+<code>
+
+3
+Which company developed JavaScript?
+Microsoft
+Sun Microsystems
+Netscape
+Oracle
+
+4
+Which symbol is used for single-line comments?
+<!-- -->
+/* */
+//
+#
+
+5
+What does console.log() do?
+Shows alert
+Prints output to console
+Reads input
+Stops execution
+
+6
+Which keyword is used to declare a variable (ES6)?
+var
+dim
+let
+define
+
+7
+Which data type is not primitive?
+Number
+String
+Boolean
+Object
+
+8
+What is the result of typeof null?
+null
+object
+undefined
+number
+
+9
+Which operator is used for strict equality?
+==
+=
+===
+!=
+
+10
+What does NaN stand for?
+No assigned Number
+Not a Number
+New assigned Number
+Null and Number
+
+11
+Which operator is used to assign a value?
+==
+=
+===
+=>
+
+12
+Which of the following is a logical operator?
++
+&&
+%
+=
+
+13
+How many times will a for loop run if condition is false initially?
+0
+1
+Infinite
+Error
+
+14
+Which statement is used to stop a loop?
+stop
+break
+exit
+end
+
+15
+Which control structure chooses between alternatives?
+Loop
+Function
+Conditional
+Operator
+
+16
+Which keyword defines a function?
+method
+func
+function
+def
+
+17
+What is returned by default from a function?
+0
+null
+undefined
+false
+
+18
+How do you call a function named test?
+call test
+test()
+run test
+execute test
+
+19
+What is a parameter?
+Returned value
+Function input
+Function output
+Variable
+
+20
+Which keyword ends function execution?
+break
+stop
+end
+return
+
+21
+How is an array defined?
+{}
+()
+[]
+<>
+
+22
+Array indices start from?
+0
+1
+-1
+any
+
+23
+Which method adds an element at the end of an array?
+push()
+pop()
+shift()
+unshift()
+
+24
+Which method removes the last array element?
+pop()
+push()
+slice()
+delete()
+
+25
+Which method extracts a portion of an array?
+cut()
+splice()
+slice()
+split()
+
+26
+What does length property return?
+Size in bytes
+Number of elements
+Last index
+First index
+
+27
+Which loop is best for arrays?
+for
+while
+for...of
+do...while
+
+28
+What is an object in JavaScript?
+Primitive
+Function
+Key-value pair collection
+Array
+
+29
+How is an object created?
+[]
+{}
+()
+<>
+
+30
+What is a property?
+Object method
+Object variable
+Key of object
+Function
+
+31
+How do you access object property name?
+obj(name)
+obj->name
+obj.name
+obj[name()]
+
+32
+What does this refer to in an object?
+Global scope
+Current object
+Function
+Window
+
+33
+Which method converts object to JSON string?
+parse()
+stringify()
+object()
+convert()
+
+34
+Which keyword prevents re-declaration?
+var
+let
+const
+static
+
+35
+What happens if const value is reassigned?
+Works
+Warning
+Error
+Ignored
+
+36
+Which operator checks value and type?
+==
+=
+===
+!=
+
+37
+What is a callback function?
+Function with no name
+Function passed as argument
+Built-in function
+Arrow function
+
+38
+Which array method iterates over elements?
+map()
+set()
+get()
+join()
+
+39
+Which keyword creates block scope?
+var
+let
+const
+Both B & C
+
+40
+What does alert() do?
+Logs output
+Displays popup
+Reads input
+Closes window
+
+41
+Which value is falsy?
+"0"
+[]
+0
+{}
+
+42
+Which operator is ternary?
+?:
+??
+=>
+&&
+
+43
+What does Array.isArray() check?
+Length
+Data type
+Value
+Existence
+
+44
+How do you declare arrow function?
+=>
+function =>
+()
+==>
+
+45
+Which object is global in browser?
+document
+window
+console
+screen
+
+46
+What does parseInt() do?
+Converts to float
+Converts to integer
+Rounds value
+Stringify
+
+47
+What does undefined mean?
+Empty value
+Not assigned
+Null
+Zero
+
+48
+Which loop executes at least once?
+for
+while
+do...while
+for...of
+
+49
+What is JSON?
+JavaScript Object Notation
+Java Source Object
+JavaScript Operator
+Java Syntax
+
+50
+Which is used to debug JavaScript?
+print()
+debug()
+console.log()
+alert()
+
+

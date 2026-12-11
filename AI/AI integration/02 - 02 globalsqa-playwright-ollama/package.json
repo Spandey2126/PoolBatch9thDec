@@ -1,0 +1,30 @@
+{
+  "name": "globalsqa-playwright-ollama",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript visibility checks assisted by local Llama 3 over Ollama POST",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test tests/demo-tabs.spec.ts",
+    "test:headed": "playwright test tests/demo-tabs.spec.ts --headed",
+    "test:browser": "playwright test tests/browser-only.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

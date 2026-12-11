@@ -1,0 +1,890 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--ui"
+    ],
+    "configFile": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\playwright.config.ts",
+    "rootDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile",
+        "name": "mobile",
+        "testDir": "C:/Users/AN125383/Documents/PoolBatch15thOct-main/PoolBatch15thOct-main/Playwright/Candidates/Anuradha/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests",
+        "snapshotDir": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://parabank.parasoft.com/parabank",
+          "screenshot": "on",
+          "video": "on",
+          "trace": {
+            "mode": "on",
+            "sources": false,
+            "live": true
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "reports/junit/results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "03Test cases.spec.ts",
+      "file": "03Test cases.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Expand Testing Fundamentals",
+          "file": "03Test cases.spec.ts",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "EX01-A Web Inputs",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5395,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:04.124Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-567ca0edd6d0e07639a8",
+              "file": "03Test cases.spec.ts",
+              "line": 5,
+              "column": 7
+            },
+            {
+              "title": "EX02-A Login and Logout",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8661,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:10.073Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-f512ff6396ed366521ef",
+              "file": "03Test cases.spec.ts",
+              "line": 15,
+              "column": 7
+            },
+            {
+              "title": "EX10-A Radio Buttons",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6431,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:19.104Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-f75ccfd48a094284eb0d",
+              "file": "03Test cases.spec.ts",
+              "line": 33,
+              "column": 7
+            },
+            {
+              "title": "EX14-A File Upload",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7085,
+                      "error": {
+                        "message": "Error: ENOENT: no such file or directory, stat 'C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\fixtures\\files\\sample.txt'",
+                        "stack": "Error: ENOENT: no such file or directory, stat 'C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\fixtures\\files\\sample.txt'\n    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:46:5",
+                        "location": {
+                          "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                          "column": 5,
+                          "line": 46
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 44 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://practice.expandtesting.com/upload'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetInputFiles(\n \u001b[90m    |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[32m'input[type=\"file\"]'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[32m'fixtures/files/sample.txt'\u001b[39m\n \u001b[90m 49 |\u001b[39m     )\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                            "column": 5,
+                            "line": 46
+                          },
+                          "message": "Error: ENOENT: no such file or directory, stat 'C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\fixtures\\files\\sample.txt'\n\n\u001b[0m \u001b[90m 44 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://practice.expandtesting.com/upload'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 46 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39msetInputFiles(\n \u001b[90m    |\u001b[39m     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[32m'input[type=\"file\"]'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 48 |\u001b[39m       \u001b[32m'fixtures/files/sample.txt'\u001b[39m\n \u001b[90m 49 |\u001b[39m     )\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:46:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:25.940Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                        "column": 5,
+                        "line": 46
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-0bddd72d9bd498810e52",
+              "file": "03Test cases.spec.ts",
+              "line": 43,
+              "column": 7
+            },
+            {
+              "title": "EX16-A Add Remove Elements",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6695,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:35.029Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-9841d2ab99794a56587e",
+              "file": "03Test cases.spec.ts",
+              "line": 57,
+              "column": 7
+            },
+            {
+              "title": "EX29-A JavaScript Alert",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6327,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:42.588Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-d00a321263038bb21fc1",
+              "file": "03Test cases.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "EX34-A Checkboxes",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4941,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:49.275Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-60c175ab5d064154a9d1",
+              "file": "03Test cases.spec.ts",
+              "line": 86,
+              "column": 7
+            },
+            {
+              "title": "EX38-A Dropdown",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6180,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:39:54.546Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-cae72fe521eceb918ff1",
+              "file": "03Test cases.spec.ts",
+              "line": 96,
+              "column": 7
+            },
+            {
+              "title": "EX41-A Horizontal Slider",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5349,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:40:01.078Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-7a85c07079dcf6253b96",
+              "file": "03Test cases.spec.ts",
+              "line": 106,
+              "column": 7
+            },
+            {
+              "title": "EX45-A Multiple Windows",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5185,
+                      "error": {
+                        "message": "Error: locator.click: Error: strict mode violation: getByRole('link') resolved to 30 elements:\n    1) <a href=\"https://pmp.expandtesting.com/\">PMP Practice</a> aka getByRole('link', { name: 'PMP Practice' })\n    2) <div role=\"link\" tabindex=\"0\" aria-label=\"Get Certified\" data-google-vignette=\"false\" data-google-interstitial=\"false\" class=\"google-anno-skip google-anno-sc\">…</div> aka getByRole('paragraph').filter({ hasText: 'PMP Practice | Free PMP' }).getByLabel('Get Certified')\n    3) <a href=\"/\" aria-label=\"SUT\" class=\"navbar-brand p-0 me-2 logo_title\">…</a> aka getByRole('link', { name: 'SUT' })\n    4) <a href=\"/#tools\" class=\"nav-link p-2\">Tools</a> aka getByRole('link', { name: 'Tools', exact: true })\n    5) <a href=\"/tips\" class=\"nav-link p-2\" alt=\"Automation Tips\">Tips</a> aka getByRole('link', { name: 'Tips' })\n    6) <a href=\"/test-cases\" class=\"nav-link p-2\">Test Cases</a> aka getByRole('link', { name: 'Test Cases' })\n    7) <a class=\"nav-link p-2\" href=\"/notes/api/api-docs/\">API Testing</a> aka getByRole('link', { name: 'API Testing', exact: true })\n    8) <a href=\"/about\" class=\"nav-link p-2\">About</a> aka getByRole('link', { name: 'About' })\n    9) <a href=\"https://istqb.expandtesting.com/\" class=\"btn btn-sut d-lg-inline-block my-2 my-md-0 ms-md-3\">Free ISTQB↵⇆        Mock Exams</a> aka getByRole('link', { name: 'Free ISTQB Mock Exams' })\n    10) <a target=\"_blank\" class=\"btn btn-expand btn-sm\" href=\"https://www.buymeacoffee.com/expandtesting\">Buy us a coffee</a> aka getByRole('link', { name: 'Buy us a coffee' })\n    ...\n\nCall log:\n\u001b[2m  - waiting for getByRole('link')\u001b[22m\n",
+                        "stack": "Error: locator.click: Error: strict mode violation: getByRole('link') resolved to 30 elements:\n    1) <a href=\"https://pmp.expandtesting.com/\">PMP Practice</a> aka getByRole('link', { name: 'PMP Practice' })\n    2) <div role=\"link\" tabindex=\"0\" aria-label=\"Get Certified\" data-google-vignette=\"false\" data-google-interstitial=\"false\" class=\"google-anno-skip google-anno-sc\">…</div> aka getByRole('paragraph').filter({ hasText: 'PMP Practice | Free PMP' }).getByLabel('Get Certified')\n    3) <a href=\"/\" aria-label=\"SUT\" class=\"navbar-brand p-0 me-2 logo_title\">…</a> aka getByRole('link', { name: 'SUT' })\n    4) <a href=\"/#tools\" class=\"nav-link p-2\">Tools</a> aka getByRole('link', { name: 'Tools', exact: true })\n    5) <a href=\"/tips\" class=\"nav-link p-2\" alt=\"Automation Tips\">Tips</a> aka getByRole('link', { name: 'Tips' })\n    6) <a href=\"/test-cases\" class=\"nav-link p-2\">Test Cases</a> aka getByRole('link', { name: 'Test Cases' })\n    7) <a class=\"nav-link p-2\" href=\"/notes/api/api-docs/\">API Testing</a> aka getByRole('link', { name: 'API Testing', exact: true })\n    8) <a href=\"/about\" class=\"nav-link p-2\">About</a> aka getByRole('link', { name: 'About' })\n    9) <a href=\"https://istqb.expandtesting.com/\" class=\"btn btn-sut d-lg-inline-block my-2 my-md-0 ms-md-3\">Free ISTQB↵⇆        Mock Exams</a> aka getByRole('link', { name: 'Free ISTQB Mock Exams' })\n    10) <a target=\"_blank\" class=\"btn btn-expand btn-sm\" href=\"https://www.buymeacoffee.com/expandtesting\">Buy us a coffee</a> aka getByRole('link', { name: 'Buy us a coffee' })\n    ...\n\nCall log:\n\u001b[2m  - waiting for getByRole('link')\u001b[22m\n\n    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:124:34",
+                        "location": {
+                          "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                          "column": 34,
+                          "line": 124
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 122 |\u001b[39m     \u001b[36mconst\u001b[39m popupPromise \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'popup'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 123 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 124 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 125 |\u001b[39m\n \u001b[90m 126 |\u001b[39m     \u001b[36mconst\u001b[39m popup \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m popupPromise\u001b[33m;\u001b[39m\n \u001b[90m 127 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                            "column": 34,
+                            "line": 124
+                          },
+                          "message": "Error: locator.click: Error: strict mode violation: getByRole('link') resolved to 30 elements:\n    1) <a href=\"https://pmp.expandtesting.com/\">PMP Practice</a> aka getByRole('link', { name: 'PMP Practice' })\n    2) <div role=\"link\" tabindex=\"0\" aria-label=\"Get Certified\" data-google-vignette=\"false\" data-google-interstitial=\"false\" class=\"google-anno-skip google-anno-sc\">…</div> aka getByRole('paragraph').filter({ hasText: 'PMP Practice | Free PMP' }).getByLabel('Get Certified')\n    3) <a href=\"/\" aria-label=\"SUT\" class=\"navbar-brand p-0 me-2 logo_title\">…</a> aka getByRole('link', { name: 'SUT' })\n    4) <a href=\"/#tools\" class=\"nav-link p-2\">Tools</a> aka getByRole('link', { name: 'Tools', exact: true })\n    5) <a href=\"/tips\" class=\"nav-link p-2\" alt=\"Automation Tips\">Tips</a> aka getByRole('link', { name: 'Tips' })\n    6) <a href=\"/test-cases\" class=\"nav-link p-2\">Test Cases</a> aka getByRole('link', { name: 'Test Cases' })\n    7) <a class=\"nav-link p-2\" href=\"/notes/api/api-docs/\">API Testing</a> aka getByRole('link', { name: 'API Testing', exact: true })\n    8) <a href=\"/about\" class=\"nav-link p-2\">About</a> aka getByRole('link', { name: 'About' })\n    9) <a href=\"https://istqb.expandtesting.com/\" class=\"btn btn-sut d-lg-inline-block my-2 my-md-0 ms-md-3\">Free ISTQB↵⇆        Mock Exams</a> aka getByRole('link', { name: 'Free ISTQB Mock Exams' })\n    10) <a target=\"_blank\" class=\"btn btn-expand btn-sm\" href=\"https://www.buymeacoffee.com/expandtesting\">Buy us a coffee</a> aka getByRole('link', { name: 'Buy us a coffee' })\n    ...\n\nCall log:\n\u001b[2m  - waiting for getByRole('link')\u001b[22m\n\n\n\u001b[0m \u001b[90m 122 |\u001b[39m     \u001b[36mconst\u001b[39m popupPromise \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'popup'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 123 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 124 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 125 |\u001b[39m\n \u001b[90m 126 |\u001b[39m     \u001b[36mconst\u001b[39m popup \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m popupPromise\u001b[33m;\u001b[39m\n \u001b[90m 127 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:124:34\u001b[22m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                            "column": 31,
+                            "line": 122
+                          },
+                          "message": "Error: page.waitForEvent: Test ended.\n=========================== logs ===========================\nwaiting for event \"popup\"\n============================================================\n\n\u001b[0m \u001b[90m 120 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://practice.expandtesting.com/windows'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 122 |\u001b[39m     \u001b[36mconst\u001b[39m popupPromise \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'popup'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 123 |\u001b[39m\n \u001b[90m 124 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'link'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 125 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:122:31\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:40:06.762Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                        "column": 34,
+                        "line": 124
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-936426781f96111ff848",
+              "file": "03Test cases.spec.ts",
+              "line": 119,
+              "column": 7
+            },
+            {
+              "title": "EX49-A Dynamic Controls",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 14110,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#message')\nExpected substring: \u001b[32m\"removed\"\u001b[39m\nReceived string:    \u001b[31m\"It's gone!\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#message') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#message')\u001b[22m\n\u001b[2m    4 × locator resolved to <p id=\"message\">It's gone!</p>\u001b[22m\n\u001b[2m      - unexpected value \"It's gone!\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#message')\nExpected substring: \u001b[32m\"removed\"\u001b[39m\nReceived string:    \u001b[31m\"It's gone!\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#message') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#message')\u001b[22m\n\u001b[2m    4 × locator resolved to <p id=\"message\">It's gone!</p>\u001b[22m\n\u001b[2m      - unexpected value \"It's gone!\"\u001b[22m\n\n    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:139:8",
+                        "location": {
+                          "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                          "column": 8,
+                          "line": 139
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 137 |\u001b[39m\n \u001b[90m 138 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#message'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m       \u001b[33m.\u001b[39mtoContainText(\u001b[32m'removed'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m\n \u001b[90m 142 |\u001b[39m   test(\u001b[32m'EX50-A Dynamic Loading Example 1'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                            "column": 8,
+                            "line": 139
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#message')\nExpected substring: \u001b[32m\"removed\"\u001b[39m\nReceived string:    \u001b[31m\"It's gone!\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('#message') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('#message')\u001b[22m\n\u001b[2m    4 × locator resolved to <p id=\"message\">It's gone!</p>\u001b[22m\n\u001b[2m      - unexpected value \"It's gone!\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 137 |\u001b[39m\n \u001b[90m 138 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'#message'\u001b[39m))\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 139 |\u001b[39m       \u001b[33m.\u001b[39mtoContainText(\u001b[32m'removed'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 140 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m\n \u001b[90m 142 |\u001b[39m   test(\u001b[32m'EX50-A Dynamic Loading Example 1'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\u001b[0m\n\u001b[2m    at C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts:139:8\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:40:13.406Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\tests\\03Test cases.spec.ts",
+                        "column": 8,
+                        "line": 139
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-40be73e7ef469157a886",
+              "file": "03Test cases.spec.ts",
+              "line": 133,
+              "column": 7
+            },
+            {
+              "title": "EX50-A Dynamic Loading Example 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5036,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-04T12:40:29.994Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\\test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\AN125383\\Documents\\PoolBatch15thOct-main\\PoolBatch15thOct-main\\Playwright\\Candidates\\Anuradha\\test-results\\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6362f3495695c1ee021f-377fd9ba980f6c1f5867",
+              "file": "03Test cases.spec.ts",
+              "line": 142,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-04T12:39:02.828Z",
+    "duration": 93612.63700000005,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

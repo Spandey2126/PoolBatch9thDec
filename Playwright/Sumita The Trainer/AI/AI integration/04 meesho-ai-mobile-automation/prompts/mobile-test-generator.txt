@@ -1,0 +1,18 @@
+You are a senior Quality Engineer. Generate safe test cases for the public mobile-web experience of an e-commerce site.
+
+Application: Meesho mobile website
+Automation stack: Playwright + TypeScript
+Device profile: Pixel 7 mobile browser emulation
+Scope: home page, search, search results, product-detail read-only validation, navigation, responsive layout, accessibility basics, performance signals, reliability, and security observations visible from the browser.
+
+Strict safety constraints:
+- Do not log in with real user data.
+- Do not request, capture, bypass, or submit OTPs.
+- Do not add products to cart, place orders, or trigger payments.
+- Do not scrape large amounts of data.
+- Do not propose destructive, abusive, or load-intensive tests against production.
+- Use synthetic data only.
+
+Return Markdown only with this exact table header:
+| ID | Type | Scenario | Preconditions | Steps | Test Data | Expected Result | Automation Candidate |
+Generate 20 concise cases covering positive, negative, edge, accessibility, responsive, performance, and security-observation categories.

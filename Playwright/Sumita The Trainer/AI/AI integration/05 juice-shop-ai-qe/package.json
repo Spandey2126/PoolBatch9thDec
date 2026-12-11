@@ -1,0 +1,27 @@
+{
+  "name": "juice-shop-ai-qe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript performance, contract and safe security automation for OWASP Juice Shop with local Ollama/Llama 3 integration.",
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "test": "playwright test",
+    "test:smoke": "playwright test tests/smoke",
+    "test:performance": "playwright test tests/performance",
+    "test:contract": "playwright test tests/contract",
+    "test:security": "playwright test tests/security",
+    "test:all": "npm run ai:generate && playwright test",
+    "ai:generate": "tsx src/ai/generate-test-ideas.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "clean": "node -e \"require('fs').rmSync('playwright-report',{recursive:true,force:true});require('fs').rmSync('test-results',{recursive:true,force:true});require('fs').mkdirSync('test-results',{recursive:true})\""
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "zod": "^3.24.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "generatedAt": "example-only",
+  "ideas": [
+    {
+      "id": "AI-001",
+      "area": "contract",
+      "title": "Verify product search preserves the response envelope for a no-match query",
+      "steps": ["Send a read-only search request with an unlikely term", "Validate status, content type, status field, and data array"],
+      "expected": "The API returns a stable JSON envelope and an empty data array",
+      "risk": "low"
+    }
+  ]
+}

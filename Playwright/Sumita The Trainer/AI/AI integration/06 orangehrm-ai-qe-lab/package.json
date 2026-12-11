@@ -1,0 +1,28 @@
+{
+  "name": "orangehrm-ai-qe-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript automation for performance, contract and passive security testing with local Ollama/Llama 3 integration.",
+  "scripts": {
+    "clean": "rimraf playwright-report test-results reports/*.json generated/*.json",
+    "install:browsers": "playwright install chromium",
+    "test": "playwright test",
+    "test:performance": "playwright test tests/performance",
+    "test:contract": "playwright test tests/contract",
+    "test:security": "playwright test tests/security",
+    "test:all": "npm run ai:generate && playwright test",
+    "ai:check": "tsx src/ai/check-ollama.ts",
+    "ai:generate": "tsx src/ai/generate-test-ideas.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^22.15.0",
+    "dotenv": "^16.5.0",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "zod": "^3.25.0"
+  }
+}

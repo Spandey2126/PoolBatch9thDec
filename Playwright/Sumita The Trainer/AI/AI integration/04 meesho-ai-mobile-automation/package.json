@@ -1,0 +1,27 @@
+{
+  "name": "meesho-ai-mobile-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript mobile-web automation starter for Meesho with local Ollama Llama 3 integration",
+  "scripts": {
+    "install:browsers": "playwright install chromium",
+    "test": "playwright test",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:functional": "playwright test tests/functional --project=mobile-chrome",
+    "test:nonfunctional": "playwright test tests/nonfunctional --project=mobile-chrome",
+    "test:headed": "playwright test --project=mobile-chrome --headed",
+    "test:debug": "playwright test --project=mobile-chrome --debug",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "ai:health": "tsx src/ai/health-check.ts",
+    "ai:generate": "tsx src/ai/generate-test-cases.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

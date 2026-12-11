@@ -1,0 +1,15 @@
+Requirement ID	Requirement Description	Test Case ID	Automated
+EX06	Upload File	EX06-A	Yes
+EX07	Frame Handling	EX07-A	Yes
+EX08	Alert Dialog	EX08-A	Yes
+EX08	Confirm Dialog	EX08-B	Yes
+EX08	Prompt Dialog	EX08-C	Yes
+EX09	Browser Information	EX09-A	Yes
+EX10	Drag And Drop	EX10-A	Yes
+EX12	Drag Red Circle	EX12-A	Yes
+EX12	Drag Green Circle	EX12-B	Yes
+EX13	Form Validation	EX13-A	Yes
+EX15	File Download	EX15-A	Yes
+EX16	Add Element	EX16-A	Yes
+EX16	Remove Element	EX16-B	Yes
+EX20	Infinite Scroll	EX20-A	Yes

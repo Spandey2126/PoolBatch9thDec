@@ -1,0 +1,71 @@
+website Link: https://conduit.bondaracademy.com/
+
+Post:
+----------------------------------
+test('Create Article', async ({ request }) => {
+  const newArticleResponse = await request.post('https://conduit-api.bondaracademy.com/api/articles/', {
+    data: {
+      "article": {
+        "title": "Article Title",
+        "description": "Test description",
+        "body": "Test body",
+        "tagList": []
+      }
+    },
+    headers: {
+      Authorization: 'Bearer <token_value>'
+    }
+  })
+  const newArticleResponseJSON = await newArticleResponse.json()
+  expect(newArticleResponse.status()).toEqual(201)
+  expect(newArticleResponseJSON.article.title).toEqual('Article Title')
+})
+
+************************************************************
+Get:
+-------------------------------
+test('Get Test Tags', async ({ request }) => {
+  const tagsResponse = await request.get('https://conduit-api.bondaracademy.com/api/tags')
+  const tagsResponseJSON = await tagsResponse.json()
+
+  expect(tagsResponse.status()).toEqual(200)
+  expect(tagsResponseJSON.tags[0]).toEqual('Test')
+});
+
+*************************************************************
+
+Put:
+-----------------------------------
+
+test('Update Article', async ({ request }) => {
+  const updateArticleResponse = await request.put(`https://conduit-api.bondaracademy.com/api/articles/Article-Title-123`, {
+    data: {
+      "article": {
+        "title": "NEW Article Title",
+        "description": "Test description",
+        "body": "Test body",
+        "tagList": []
+      }
+    },
+    headers: {
+      Authorization: 'Bearer <token_value>'
+    }
+  })
+  const updateArticleResponseJSON =  await updateArticleResponse.json()
+  expect(updateArticleResponse.status()).toEqual(200)
+  expect(updateArticleResponseJSON.article.title).toEqual('NEW Article Title')
+})
+
+****************************************************
+DELETE:
+--------------------------------------------------------
+
+test('Delete Article', async ({ request }) => {
+  const deleteArticleResponse = await request.delete(`https://conduit-api.bondaracademy.com/api/articles/Article-Title-123`, {
+    headers: {
+      Authorization: authToken
+    }
+  })
+  expect(deleteArticleResponse.status()).toEqual(204)
+})
+

@@ -1,0 +1,32 @@
+{
+  "name": "orangehrm-playwright-pom",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Playwright + TypeScript Page Object Model framework using OrangeHRM demo site",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:dashboard": "playwright test tests/dashboard.spec.ts",
+    "test:myinfo": "playwright test tests/my-info.spec.ts",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://opensource-demo.orangehrmlive.com/",
+    "test:ci": "playwright test --project=chromium"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "pom",
+    "page-object-model",
+    "orangehrm",
+    "automation-testing"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^22.10.2",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.2"
+  }
+}

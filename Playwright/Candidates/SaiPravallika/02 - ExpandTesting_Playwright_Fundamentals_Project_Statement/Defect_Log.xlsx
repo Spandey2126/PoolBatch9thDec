@@ -1,0 +1,5 @@
+Defect ID	Module	Description	Severity	Status
+DEF-001	Login	Invalid Login error locator not identified initially (#flash.error)	Medium	Closed
+
+Defect ID	Module	Description	Severity	Status
+DEF-002	Frame	Generic iframe locator causing strict mode violation	Medium	Closed

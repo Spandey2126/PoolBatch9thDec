@@ -1,0 +1,11 @@
+ORANGEHRM PLAYWRIGHT POM - QUICK START
+
+1. Extract this project.
+2. Open the folder in Visual Studio Code.
+3. Run: npm install
+4. Run: npx playwright install chromium
+5. Copy .env.example to .env
+6. Run: npm test
+7. Run: npm run report
+
+Detailed instructions are available in README.md.

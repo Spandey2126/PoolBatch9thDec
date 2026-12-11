@@ -1,0 +1,23 @@
+{
+  "name": "globalsqa-playwright-ollama",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript automation project with local Ollama Llama3 test case generation",
+  "scripts": {
+    "test": "playwright test",
+    "test:functional": "playwright test tests/functional",
+    "test:nonfunctional": "playwright test tests/non-functional",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "generate:testcases": "tsx src/ai/generate-test-cases.ts",
+    "check:ollama": "tsx src/ai/check-ollama.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

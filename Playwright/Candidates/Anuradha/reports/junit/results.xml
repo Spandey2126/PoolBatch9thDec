@@ -1,0 +1,282 @@
+<testsuites id="" name="" tests="12" failures="1" skipped="0" errors="2" time="93.61263700000005">
+<testsuite name="03Test cases.spec.ts" timestamp="2026-11-04T12:39:03.600Z" hostname="chromium" tests="12" failures="1" skipped="0" time="81.395" errors="2">
+<testcase name="Expand Testing Fundamentals › EX01-A Web Inputs" classname="03Test cases.spec.ts" time="5.395">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX01-A-Web-Inputs-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX02-A Login and Logout" classname="03Test cases.spec.ts" time="8.661">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ba15d-als-EX02-A-Login-and-Logout-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX10-A Radio Buttons" classname="03Test cases.spec.ts" time="6.431">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-dbe80-entals-EX10-A-Radio-Buttons-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX14-A File Upload" classname="03Test cases.spec.ts" time="7.085">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="ENOENT: no such file or directory, stat &apos;C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\fixtures\files\sample.txt&apos;" type="Error">
+<![CDATA[  [chromium] › 03Test cases.spec.ts:43:7 › Expand Testing Fundamentals › EX14-A File Upload ────────
+
+    Error: ENOENT: no such file or directory, stat 'C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\fixtures\files\sample.txt'
+
+      44 |     await page.goto('https://practice.expandtesting.com/upload');
+      45 |
+    > 46 |     await page.setInputFiles(
+         |     ^
+      47 |       'input[type="file"]',
+      48 |       'fixtures/files/sample.txt'
+      49 |     );
+        at C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\tests\03Test cases.spec.ts:46:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace "..\test-results\03Test cases-Expand-Testing-Fundamentals-EX14-A-File-Upload-chromium\trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX16-A Add Remove Elements" classname="03Test cases.spec.ts" time="6.695">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-8e0de--EX16-A-Add-Remove-Elements-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX29-A JavaScript Alert" classname="03Test cases.spec.ts" time="6.327">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-639bc-als-EX29-A-JavaScript-Alert-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX34-A Checkboxes" classname="03Test cases.spec.ts" time="4.941">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX34-A-Checkboxes-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX38-A Dropdown" classname="03Test cases.spec.ts" time="6.18">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testing-Fundamentals-EX38-A-Dropdown-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX41-A Horizontal Slider" classname="03Test cases.spec.ts" time="5.349">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-81e84-ls-EX41-A-Horizontal-Slider-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX45-A Multiple Windows" classname="03Test cases.spec.ts" time="5.185">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\trace.zip]]
+]]>
+</system-out>
+<error message="locator.click: Error: strict mode violation: getByRole(&apos;link&apos;) resolved to 30 elements:" type="Error">
+<![CDATA[  [chromium] › 03Test cases.spec.ts:119:7 › Expand Testing Fundamentals › EX45-A Multiple Windows ──
+
+    Error: locator.click: Error: strict mode violation: getByRole('link') resolved to 30 elements:
+        1) <a href="https://pmp.expandtesting.com/">PMP Practice</a> aka getByRole('link', { name: 'PMP Practice' })
+        2) <div role="link" tabindex="0" aria-label="Get Certified" data-google-vignette="false" data-google-interstitial="false" class="google-anno-skip google-anno-sc">…</div> aka getByRole('paragraph').filter({ hasText: 'PMP Practice | Free PMP' }).getByLabel('Get Certified')
+        3) <a href="/" aria-label="SUT" class="navbar-brand p-0 me-2 logo_title">…</a> aka getByRole('link', { name: 'SUT' })
+        4) <a href="/#tools" class="nav-link p-2">Tools</a> aka getByRole('link', { name: 'Tools', exact: true })
+        5) <a href="/tips" class="nav-link p-2" alt="Automation Tips">Tips</a> aka getByRole('link', { name: 'Tips' })
+        6) <a href="/test-cases" class="nav-link p-2">Test Cases</a> aka getByRole('link', { name: 'Test Cases' })
+        7) <a class="nav-link p-2" href="/notes/api/api-docs/">API Testing</a> aka getByRole('link', { name: 'API Testing', exact: true })
+        8) <a href="/about" class="nav-link p-2">About</a> aka getByRole('link', { name: 'About' })
+        9) <a href="https://istqb.expandtesting.com/" class="btn btn-sut d-lg-inline-block my-2 my-md-0 ms-md-3">Free ISTQB↵⇆        Mock Exams</a> aka getByRole('link', { name: 'Free ISTQB Mock Exams' })
+        10) <a target="_blank" class="btn btn-expand btn-sm" href="https://www.buymeacoffee.com/expandtesting">Buy us a coffee</a> aka getByRole('link', { name: 'Buy us a coffee' })
+        ...
+
+    Call log:
+      - waiting for getByRole('link')
+
+
+      122 |     const popupPromise = page.waitForEvent('popup');
+      123 |
+    > 124 |     await page.getByRole('link').click();
+          |                                  ^
+      125 |
+      126 |     const popup = await popupPromise;
+      127 |
+        at C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\tests\03Test cases.spec.ts:124:34
+
+    Error: page.waitForEvent: Test ended.
+    =========================== logs ===========================
+    waiting for event "popup"
+    ============================================================
+
+      120 |     await page.goto('https://practice.expandtesting.com/windows');
+      121 |
+    > 122 |     const popupPromise = page.waitForEvent('popup');
+          |                               ^
+      123 |
+      124 |     await page.getByRole('link').click();
+      125 |
+        at C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\tests\03Test cases.spec.ts:122:31
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\error-context.md
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace "..\test-results\03Test cases-Expand-Testin-bf109-als-EX45-A-Multiple-Windows-chromium\trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX49-A Dynamic Controls" classname="03Test cases.spec.ts" time="14.11">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\error-context.md]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium] › 03Test cases.spec.ts:133:7 › Expand Testing Fundamentals › EX49-A Dynamic Controls ──
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('#message')
+    Expected substring: "removed"
+    Received string:    "It's gone!"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('#message') with timeout 5000ms
+      - waiting for locator('#message')
+        4 × locator resolved to <p id="message">It's gone!</p>
+          - unexpected value "It's gone!"
+
+
+      137 |
+      138 |     await expect(page.locator('#message'))
+    > 139 |       .toContainText('removed');
+          |        ^
+      140 |   });
+      141 |
+      142 |   test('EX50-A Dynamic Loading Example 1', async ({ page }) => {
+        at C:\Users\AN125383\Documents\PoolBatch15thOct-main\PoolBatch15thOct-main\Playwright\Candidates\Anuradha\tests\03Test cases.spec.ts:139:8
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace "..\test-results\03Test cases-Expand-Testin-ca8fe-als-EX49-A-Dynamic-Controls-chromium\trace.zip"
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Expand Testing Fundamentals › EX50-A Dynamic Loading Example 1" classname="03Test cases.spec.ts" time="5.036">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\video.webm]]
+
+[[ATTACHMENT|..\..\test-results\03Test cases-Expand-Testin-ffb8f-A-Dynamic-Loading-Example-1-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

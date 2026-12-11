@@ -1,0 +1,11 @@
+{
+  "name": "playwright-ai-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.45.0",
+    "axios": "^1.6.0"
+  }
+}

@@ -1,0 +1,294 @@
+PLAYWRIGHT TYPESCRIPT POM - GITHUB CI/CD GUIDE
+================================================
+
+Project: OrangeHRM Playwright TypeScript POM Framework
+Sample site: https://opensource-demo.orangehrmlive.com/
+
+1. WHAT CI/CD MEANS FOR THIS PROJECT
+-------------------------------------
+Continuous Integration (CI) automatically installs dependencies and runs the
+Playwright tests whenever code is pushed or a pull request is created.
+
+The workflow also preserves the Playwright HTML report. When a test fails, it
+preserves screenshots, videos, traces, and other files from test-results.
+
+This sample implements CI and report delivery. It does not deploy an
+application because this repository is a test-automation framework, not the
+OrangeHRM application itself.
+
+2. FILE ADDED TO THE PROJECT
+----------------------------
+.github/workflows/playwright.yml
+
+GitHub automatically detects YAML workflow files inside .github/workflows.
+
+3. PREREQUISITES
+----------------
+- A GitHub account
+- Git installed
+- Node.js 18 or newer; Node.js 20 is used in CI
+- The extracted project folder
+- A GitHub repository
+
+Verify local tools:
+
+  git --version
+  node --version
+  npm --version
+
+4. RUN THE PROJECT LOCALLY FIRST
+--------------------------------
+Open a terminal in the project root and run:
+
+  npm install
+  npx playwright install chromium
+
+Create .env from the sample file:
+
+//Windows PowerShell:
+  Copy-Item .env.example .env
+
+//Windows Command Prompt:
+  copy .env.example .env
+
+//macOS or Linux:
+  cp .env.example .env
+
+Run the tests:
+
+  npm test
+
+Run the same Chromium command used by CI:
+
+  npm run test:ci
+
+5. CREATE A GITHUB REPOSITORY
+-----------------------------
+1. Sign in to GitHub.
+2. Select New repository.
+3. Enter a name such as orangehrm-playwright-pom.
+4. Select Public or Private.
+5. Do not add another README if the local project already contains one.
+6. Select Create repository.
+
+6. PUSH THE LOCAL PROJECT TO GITHUB
+-----------------------------------
+Run these commands from the project root. Replace the repository URL with your
+actual URL.
+
+  git init
+  git add .
+  git commit -m "Add Playwright POM framework and GitHub Actions"
+  git branch -M main
+  git remote add origin https://github.com/YOUR-USERNAME/orangehrm-playwright-pom.git  /*https://github.com/zen-tech-training/orangehrm-playwright-pom.git*/
+  git push -u origin main
+
+Important: .env is listed in .gitignore and must not be committed.
+
+7. ADD GITHUB ACTIONS SECRETS
+-----------------------------
+For the public OrangeHRM demo, the workflow has fallback demo credentials.
+For a real project, credentials must be stored as GitHub secrets.
+
+1. Open the GitHub repository.
+2. Select Settings.
+3. Select Secrets and variables.
+4. Select Actions.
+5. Select New repository secret.
+6. Create ORANGEHRM_USERNAME with the username value.
+7. Create ORANGEHRM_PASSWORD with the password value.
+
+The workflow reads them through:
+
+  ${{ secrets.ORANGEHRM_USERNAME }}
+  ${{ secrets.ORANGEHRM_PASSWORD }}
+
+Never add real passwords directly to YAML, TypeScript, JSON, or Git history.
+
+8. UNDERSTAND THE WORKFLOW TRIGGERS
+-----------------------------------
+The workflow runs for:
+
+- Pushes to main, master, and develop
+- Pull requests targeting main, master, and develop
+- Manual runs using workflow_dispatch
+
+The trigger section is:
+
+  on:
+    push:
+      branches: [main, master, develop]
+    pull_request:
+      branches: [main, master, develop]
+    workflow_dispatch:
+
+9. UNDERSTAND THE WORKFLOW STEPS
+--------------------------------
+Checkout repository:
+Downloads the repository code into the GitHub-hosted runner.
+
+Set up Node.js:
+Uses Node.js 20 and enables npm caching.
+
+Install project dependencies:
+Runs npm install. A production project should normally commit package-lock.json
+and use npm ci for reproducible installations.
+
+Install Chromium and Linux dependencies:
+Runs npx playwright install --with-deps chromium.
+
+Run tests:
+Runs npm run test:ci, which executes the Chromium Playwright project.
+
+Upload HTML report:
+Runs even when tests fail because it uses if: always().
+
+Upload failure evidence:
+Uploads test-results only when the test job fails.
+
+10. VIEW A WORKFLOW RUN
+-----------------------
+1. Open the repository on GitHub.
+2. Select the Actions tab.
+3. Select Playwright Tests.
+4. Open the latest run.
+5. Expand a step to read its logs.
+
+A green check means the job passed. A red cross means a step failed.
+
+11. DOWNLOAD THE PLAYWRIGHT REPORT
+----------------------------------
+1. Open the completed workflow run.
+2. Scroll to Artifacts.
+3. Download playwright-html-report.
+4. Extract the ZIP.
+5. Open index.html in a browser.
+
+For failed runs, also download playwright-test-results. It may contain traces,
+screenshots, videos, and error context.
+
+12. RUN THE WORKFLOW MANUALLY
+-----------------------------
+1. Open Actions.
+2. Select Playwright Tests.
+3. Select Run workflow.
+4. Choose the branch.
+5. Select Run workflow.
+
+13. CREATE A PULL REQUEST VALIDATION FLOW
+-----------------------------------------
+A typical team workflow is:
+
+1. Create a feature branch:
+
+   git checkout -b feature/add-login-tests
+
+2. Make and test changes locally.
+3. Commit and push:
+
+   git add .
+   git commit -m "Add login validation tests"
+   git push -u origin feature/add-login-tests
+
+4. Create a pull request into main.
+5. GitHub Actions automatically runs the Playwright tests.
+6. Merge only after the required checks pass.
+
+14. OPTIONAL BRANCH PROTECTION
+------------------------------
+For team repositories:
+
+1. Open Settings > Branches.
+2. Add a branch protection rule for main.
+3. Enable Require a pull request before merging.
+4. Enable Require status checks to pass before merging.
+5. Select the Playwright test job as a required check.
+
+This prevents failing test changes from being merged into main.
+
+15. COMMON FAILURES AND FIXES
+-----------------------------
+Failure: npm dependency installation fails
+- Confirm package.json is valid.
+- Run npm install locally.
+- Commit package-lock.json when available.
+- Use npm ci after package-lock.json is committed.
+
+Failure: Browser executable is missing
+- Confirm the workflow runs:
+  npx playwright install --with-deps chromium
+
+Failure: Login test fails
+- Confirm the demo website is available.
+- Confirm GitHub secret names match exactly.
+- Public demo data can be reset or changed by other users.
+
+Failure: Timeout waiting for a page
+- Review the uploaded trace and screenshot.
+- Confirm selectors still match the current OrangeHRM UI.
+- Avoid increasing timeouts before finding the real cause.
+
+Failure: Report artifact is missing
+- Confirm the HTML reporter output folder is playwright-report.
+- Confirm upload-artifact uses if: always().
+
+Failure: Tests pass locally but fail in CI
+- CI uses Linux and headless mode.
+- Check case-sensitive file paths.
+- Avoid dependencies on local files not committed to Git.
+- Avoid hard-coded Windows paths.
+- Use stable role, label, text, or test-id locators.
+
+16. RECOMMENDED IMPROVEMENTS FOR REAL PROJECTS
+-----------------------------------------------
+- Commit package-lock.json and replace npm install with npm ci.
+- Remove public fallback credentials from the workflow.
+- Use separate secrets and URLs for test environments.
+- Add linting and TypeScript checks before tests.
+- Split smoke and regression suites.
+- Use tags such as @smoke and @regression.
+- Add scheduled runs only when the test environment is stable.
+- Publish reports to a reporting platform when longer history is required.
+
+17. IMPORTANT FILES
+-------------------
+.github/workflows/playwright.yml  GitHub Actions workflow
+package.json                      npm scripts and dependencies
+playwright.config.ts              CI retries, workers, reporters, evidence
+.env.example                      Local environment-variable template
+.gitignore                        Prevents .env and generated reports from commit
+playwright-report/                Generated HTML report
+Test-results/                     Failure evidence such as trace/video/screenshots
+
+18. QUICK COMMAND REFERENCE
+---------------------------
+Install dependencies:
+  npm install
+
+Install Chromium:
+  npx playwright install chromium
+
+Run all tests:
+  npm test
+
+Run the CI test command locally:
+  npm run test:ci
+
+Open the local report:
+  npm run report
+
+Push a change:
+  git add .
+  git commit -m "Update Playwright tests"
+  git push
+
+19. SUCCESS CHECKLIST
+---------------------
+[ ] Tests pass locally.
+[ ] .env is not committed.
+[ ] Workflow exists under .github/workflows.
+[ ] Repository secrets are configured when required.
+[ ] Code is pushed to GitHub.
+[ ] Actions run completes successfully.
+[ ] HTML report artifact can be downloaded.
+[ ] Pull requests are protected by the Playwright status check when needed.

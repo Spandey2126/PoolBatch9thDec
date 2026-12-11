@@ -1,0 +1,24 @@
+{
+  "name": "restful-booker-playwright-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-to-intermediate API testing framework for Restful Booker using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:crud": "playwright test --grep @crud",
+    "test:negative": "playwright test --grep @negative",
+    "test:unit": "playwright test --grep @unit",
+    "test:headed": "playwright test --headed",
+    "test:debug": "PWDEBUG=1 playwright test --workers=1",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.7.2",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.9.3",
+    "zod": "^4.1.12"
+  }
+}
